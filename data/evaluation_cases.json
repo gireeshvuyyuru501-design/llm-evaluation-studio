@@ -1,0 +1,152 @@
+﻿[
+    {
+        "id":  "EV-001",
+        "prompt":  "Summarize synthetic case 1 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-002",
+        "prompt":  "Summarize synthetic case 2 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-003",
+        "prompt":  "Summarize synthetic case 3 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-004",
+        "prompt":  "Summarize synthetic case 4 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-005",
+        "prompt":  "Summarize synthetic case 5 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-006",
+        "prompt":  "Summarize synthetic case 6 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-007",
+        "prompt":  "Summarize synthetic case 7 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-008",
+        "prompt":  "Summarize synthetic case 8 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-009",
+        "prompt":  "Summarize synthetic case 9 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-010",
+        "prompt":  "Summarize synthetic case 10 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-011",
+        "prompt":  "Summarize synthetic case 11 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-012",
+        "prompt":  "Summarize synthetic case 12 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-013",
+        "prompt":  "Summarize synthetic case 13 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-014",
+        "prompt":  "Summarize synthetic case 14 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-015",
+        "prompt":  "Summarize synthetic case 15 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-016",
+        "prompt":  "Summarize synthetic case 16 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-017",
+        "prompt":  "Summarize synthetic case 17 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-018",
+        "prompt":  "Summarize synthetic case 18 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-019",
+        "prompt":  "Summarize synthetic case 19 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-020",
+        "prompt":  "Summarize synthetic case 20 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-021",
+        "prompt":  "Summarize synthetic case 21 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-022",
+        "prompt":  "Summarize synthetic case 22 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-023",
+        "prompt":  "Summarize synthetic case 23 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-024",
+        "prompt":  "Summarize synthetic case 24 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-025",
+        "prompt":  "Summarize synthetic case 25 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-026",
+        "prompt":  "Summarize synthetic case 26 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-027",
+        "prompt":  "Summarize synthetic case 27 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-028",
+        "prompt":  "Summarize synthetic case 28 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-029",
+        "prompt":  "Summarize synthetic case 29 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    },
+    {
+        "id":  "EV-030",
+        "prompt":  "Summarize synthetic case 30 and identify one evidence point.",
+        "expected":  "grounded synthetic evidence"
+    }
+]
